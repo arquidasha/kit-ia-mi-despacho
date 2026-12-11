@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Presupuestador paramétrico · IGB AEC Suite</title>
+<title>Presupuestador paramétrico · Arq. Daria Mikhina</title>
 <link rel="icon" href="../../shared/img/logo_igb.png">
 <link rel="stylesheet" href="../../shared/css/aec-theme.css">
 <style>
@@ -213,7 +213,7 @@ function showLoading() {
   res.innerHTML = `<div class="empty"><span class="scan" aria-hidden="true"></span><div class="scan-label">Generando…</div>
     <p><strong>Claude está definiendo el catálogo de conceptos…</strong></p>
     <p class="progress-note"><span id="progress-secs">0 s</span> · <span id="progress-chars">pensando</span></p>
-    <p class="dim" style="font-size:.8rem;margin:0">Los precios se aplican después, desde los datos verificados de IGB.</p></div>`;
+    <p class="dim" style="font-size:.8rem;margin:0">Los precios se aplican después, desde los datos verificados del kit.</p></div>`;
   clearInterval(timer);
   timer = setInterval(() => {
     const el = $('#progress-secs');

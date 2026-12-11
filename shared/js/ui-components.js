@@ -53,7 +53,7 @@ export function appHeader(mount, { num, title, settings = true, extra = '' }) {
   mount.innerHTML = `
     <header class="app-header">
       <div class="container">
-        <a class="brand" href="${DEMO_URL}" title="Volver a las herramientas">IGB<span class="sep">·</span>AEC</a>
+        <a class="brand" href="${DEMO_URL}" title="Volver a las herramientas">Arq.<span class="sep">·</span>Daria Mikhina</a>
         <span class="tool-title">${num ? `<span class="tool-num">${escapeHtml(num)}</span>` : ''}${escapeHtml(title)}</span>
         <span class="spacer"></span>
         ${extra}
@@ -89,7 +89,7 @@ export function openSettings({ gemini = false } = {}) {
             <input id="k-gemini" type="password" autocomplete="off" spellcheck="false" placeholder="AIza…" value="${escapeHtml(getKey(KEYS.gemini))}">
             <span class="hint">El proyecto de Google Cloud debe tener facturación activa para generar imágenes.</span>
           </div>` : ''}
-          <p class="dim" style="font-size:.8rem;margin:0">Las claves nunca se envían a servidores de IGB: van directo a Anthropic / Google.</p>
+          <p class="dim" style="font-size:.8rem;margin:0">Las claves no pasan por ningún servidor intermedio: van directo a Anthropic / Google.</p>
         </div>
         <div class="modal-foot">
           <button class="btn btn-ghost" value="clear" type="submit">Borrar claves</button>

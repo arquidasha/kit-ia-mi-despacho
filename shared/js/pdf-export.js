@@ -70,7 +70,7 @@ export async function createPdf({ title, subtitle = '', docId = '', disclaimer =
     doc.text(title, PAGE.margin + 27, PAGE.margin + 2);
     doc.setFont('helvetica', 'normal').setFontSize(8.5).setTextColor(...COLORS.dim);
     if (subtitle) doc.text(subtitle, PAGE.margin + 27, PAGE.margin + 7);
-    doc.text('IGB AEC Suite', W - PAGE.margin, PAGE.margin + 2, { align: 'right' });
+    doc.text('Arq. Daria Mikhina', W - PAGE.margin, PAGE.margin + 2, { align: 'right' });
     if (docId) doc.text(docId, W - PAGE.margin, PAGE.margin + 7, { align: 'right' });
     doc.setDrawColor(...COLORS.accent).setLineWidth(0.6);
     doc.line(PAGE.margin, PAGE.margin + PAGE.headerH - 10, W - PAGE.margin, PAGE.margin + PAGE.headerH - 10);
@@ -202,7 +202,7 @@ export async function createPdf({ title, subtitle = '', docId = '', disclaimer =
     }
     // Footers with page numbers
     const pages = doc.getNumberOfPages();
-    const stamp = `Generado el ${fmt.date()} · IGB AEC Suite`;
+    const stamp = `Generado el ${fmt.date()} · Arq. Daria Mikhina`;
     for (let i = 1; i <= pages; i++) {
       doc.setPage(i);
       doc.setDrawColor(...COLORS.line).setLineWidth(0.2).line(PAGE.margin, H - PAGE.footerH + 2, W - PAGE.margin, H - PAGE.footerH + 2);

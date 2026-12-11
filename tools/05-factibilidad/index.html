@@ -27,7 +27,7 @@
   .checklist .bad .ic { color: var(--danger); }
   .checklist .skip { color: var(--text-dim); }
   .checklist .val { font-family: var(--mono); font-size: .8rem; color: var(--text-dim); text-align: right; }
-  .plan-wrap { display: flex; justify-content: center; --plan-bg: #081533; --plan-ink: var(--gold); --plan-text: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .plan-wrap { display: flex; justify-content: center; --plan-bg: #141414; --plan-ink: var(--gold); --plan-text: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
   .plan-wrap svg { width: 100%; height: auto; display: block; }
   .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: .8rem; color: var(--text-dim); justify-content: center; margin-top: 8px; }
   .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; border: 1px solid var(--line); }
@@ -39,7 +39,7 @@
   .print-only { display: none; }
   @media print {
     .print-only { display: block; }
-    .plan-wrap { --plan-bg: #fff; --plan-ink: #8a6a1c; --plan-text: #111; }
+    .plan-wrap { --plan-bg: #fff; --plan-ink: #6b6b6b; --plan-text: #111; }
     .layout-sidebar { display: block; }
     .stats { grid-template-columns: repeat(3, 1fr); }
     .card, .stat, .verdict { break-inside: avoid; }
@@ -378,7 +378,7 @@ function render() {
       <div class="card">
         <div class="card-title"><h3 style="margin:0">Esquema del predio</h3></div>
         <div class="plan-wrap">${planSvg(r)}</div>
-        <div class="legend"><span><i style="background:repeating-linear-gradient(45deg, var(--gold) 0 1px, transparent 1px 5px);border-color:var(--gold)"></i>Desplante${r.p.desplante != null ? ' propuesto' : ' máx. (COS)'}</span><span><i style="background:rgba(79,208,138,.2);border-color:var(--ok)"></i>Área libre</span>${r.p.desplante != null ? '<span><i style="background:none;border:0;border-top:2px dashed var(--warn);height:0;width:14px"></i>Límite COS</span>' : ''}</div>
+        <div class="legend"><span><i style="background:repeating-linear-gradient(45deg, var(--gold) 0 1px, transparent 1px 5px);border-color:var(--gold)"></i>Desplante${r.p.desplante != null ? ' propuesto' : ' máx. (COS)'}</span><span><i style="background:rgba(176, 176, 176,.2);border-color:var(--ok)"></i>Área libre</span>${r.p.desplante != null ? '<span><i style="background:none;border:0;border-top:2px dashed var(--warn);height:0;width:14px"></i>Límite COS</span>' : ''}</div>
         <p class="hint" style="text-align:center;margin:6px 0 0">Representación esquemática de áreas; no indica la posición real del desplante.</p>
       </div>
     </div>
